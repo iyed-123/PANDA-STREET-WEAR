@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panda Wears DZ</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+    body{background:#0f0f0f;color:#fff;}
+    header{
+      padding:20px;display:flex;justify-content:space-between;align-items:center;
+      background:#111;position:sticky;top:0;
+    }
+    header h1{color:#f5c542;}
+    nav a{color:#fff;margin-left:15px;text-decoration:none;}
+    nav a:hover{color:#f5c542;}
+    .hero{
+      height:70vh;display:flex;flex-direction:column;justify-content:center;align-items:center;
+      text-align:center;background:linear-gradient(#111,#000);
+    }
+    .hero h2{color:#f5c542;font-size:40px;}
+    .section{padding:50px 20px;}
+    .title{text-align:center;color:#f5c542;margin-bottom:20px;}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+    .card{background:#1a1a1a;padding:15px;border-radius:12px;}
+    .card img{width:100%;border-radius:10px;}
+    .price{color:#f5c542;margin-top:8px;font-weight:bold;}
+    .btn{display:inline-block;margin-top:10px;padding:8px 10px;background:#f5c542;color:#000;text-decoration:none;border-radius:6px;}
+    footer{text-align:center;padding:20px;background:#111;}
+    .social{text-align:center;padding:20px;}
+    .social a{color:#f5c542;text-decoration:none;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Panda Wears DZ</h1>
+  <nav>
+    <a href="#products">Products</a>
+    <a href="#sizes">Sizes</a>
+    <a href="#delivery">Delivery</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Anime Streetwear DZ</h2>
+  <p>Exclusive drops • High quality prints</p>
+</section>
+
+<section id="products" class="section">
+  <h2 class="title">Products</h2>
+  <div class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/300">
+      <h3>Anime Hoodie</h3>
+      <p class="price">3500 DA</p>
+      <a class="btn" href="#">Order</a>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300">
+      <h3>T-Shirt Anime</h3>
+      <p class="price">1800 DA</p>
+      <a class="btn" href="#">Order</a>
+    </div>
+  </div>
+</section>
+
+<section id="sizes" class="section">
+  <h2 class="title">Sizes</h2>
+  <p style="text-align:center">S - M - L - XL - XXL</p>
+</section>
+
+<section id="delivery" class="section">
+  <h2 class="title">Delivery</h2>
+  <p style="text-align:center">All Algeria • 2-5 days • Payment on delivery</p>
+</section>
+
+<div class="social">
+  <h2 class="title">Contact</h2>
+  <p>Instagram:</p>
+  <a href="https://instagram.com/YOUR_USERNAME" target="_blank">@YOUR_USERNAME</a>
+</div>
+
+<footer>
+  © 2026 Panda Wears DZ
+</footer>
+
+</body>
+</html>
